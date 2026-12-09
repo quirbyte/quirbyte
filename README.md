@@ -63,7 +63,7 @@
     </tr>
     <tr>
       <td align="left"><b>DevOps</b></td>
-      <td><img src="https://skillicons.dev/icons?i=github,aws,nginx,docker,prometheus,grafana,kubernetes" />
+      <td><img src="https://skillicons.dev/icons?i=github,aws,azure,nginx,docker,prometheus,grafana,kubernetes" />
     </tr>
     <tr>
       <td align="left"><b>Tools</b></td>
